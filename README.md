@@ -1,58 +1,91 @@
-# P4：NumPy 图文编码与检索（学生版）
+# Project 4 — NumPy OpenCLIP 图文检索
 
-完成真实 OpenCLIP ViT-B-32 的图像编码、文本编码、相似度和目标函数练习。学生模型代码直接来自课程原学生版：保留 **TODO-01 至 TODO-09，共 45 处步骤空位**。只填写 `image_encoder.py`、`text_encoder.py`、`clip.py` 中标记的步骤；预处理、已有步骤、参数和参考数据保持原样。
+用纯 NumPy + Pillow 从零复现 OpenCLIP（ViT-B/32）的推理过程，实现图像编码器、文本编码器、余弦相似度与对称 CLIP 对比损失，并支持「以文搜图」和「以图搜文」双向检索。不使用任何深度学习框架。
 
-| 练习 | 文件与方法 | 保留的步骤空位 | 内容 |
-| --- | --- | ---: | --- |
-| TODO-01 | `image_encoder.py` / `ImageEncoder.patchify` | 3 | Patch 分块与轴顺序 |
-| TODO-02 | `image_encoder.py` / `MultiHeadAttention.split_heads` | 2 | 多头拆分 |
-| TODO-03 | `image_encoder.py` / `MultiHeadAttention.__call__` | 11 | Q/K/V、注意力分数、系数与输出 |
-| TODO-04 | `image_encoder.py` / `TransformerBlock.__call__` | 8 | Norm、MLP 与两次残差 |
-| TODO-05 | `image_encoder.py` / `ImageEncoder.embed` | 3 | Patch 投影、CLS 与位置 |
-| TODO-06 | `image_encoder.py` / `ImageEncoder.__call__` | 7 | 图像编码与单位化 |
-| TODO-07 | `text_encoder.py` / `TextEncoder.__call__` | 4 | 因果文本编码与 EOT 池化 |
-| TODO-08 | `clip.py` / `CLIP.similarity` | 1 | 图文相似度 |
-| TODO-09 | `clip.py` / `CLIP.contrastive_loss` | 6 | 对称 CLIP 目标函数 |
+## 环境依赖
 
-## 环境与运行
-
-使用 Python 3.9 或更新版本；仅需 NumPy 和 Pillow。无需 GPU。先安装依赖，再在本 README 所在目录运行命令：
+- Python 3.9+
+- NumPy、Pillow
 
 ```bash
-python -m pip install -r requirements.txt
-python -B test.py --check
-python -B test.py --text "a person riding a bicycle"
-python -B test.py --image "demo_data/images/n24_017ea726-ccc3-5ace-840d-11dac408bbea.jpg"
-python -B test.py --interactive
-python -B test.py --text "a basketball player" --output results
+pip install -r requirements.txt
 ```
 
-直接运行 `python -B test.py` 会进入连续交互，输入 `q` 退出。文搜图返回最佳图片路径；图搜文返回最佳 caption 和 headline。学生版尚未完成时会以退出码 2 提示首个缺失步骤；填完后再运行完整检查。可以从其他目录用脚本的相对路径启动，模型和演示数据会按脚本位置查找；查询图片及 `--output` 路径按当前工作目录解释。
+## 模型权重（重要）
 
-## 复用已完成的 P1 图像编码器
+`openclip.npz`（约 585 MB）**未随本仓库上传**，因为它超过了 GitHub 单文件 100 MB 的限制。
 
-如果已经完成并通过 P1 检查，可将**自己完成的 P1 `image_encoder.py`** 与 P1 给定的 **`helpers.py`** 一起复制到本目录，覆盖对应文件。两版 P4 都已附带同一份给定 `helpers.py`，它是 P1 的数值辅助代码，供复用时直接导入。
+请先从网盘下载，并放到项目根目录：
 
-`ImageEncoder(weights)`、`LayerNorm`、`TransformerBlock(weights, prefix, heads)` 及 `causal` 开关保持兼容。覆盖后继续使用本包完整的 `openclip.npz`，并运行 `python -B test.py --check`；P1 的仅图像参数文件不能替换它。保留本包 `text_encoder.py`、`clip.py` 和预处理/检查入口，继续完成 TODO-07 至 TODO-09。基础学生包仍保留原九组、45 处空位；复用自己已完成的 P1 是另一条完成图像部分的路径。
+> 下载链接：`<在这里粘贴你的网盘链接>`
 
-## 模型与文件
+下载后目录结构应包含：
 
-图像输入为 `[B,3,224,224]`，文本输入为 `[B,77]`；图像和文本各输出归一化的 `[B,512]`。使用现有完整微调权重，图像塔 12 层、宽度 768、12 个头；文本塔 12 层、宽度 512、8 个头。保留原有英文 Step 注释及尺寸约定，使用基础 NumPy 与 Python 完成题目。
+```
+project4-multimodal-student/
+├── openclip.npz          # 从这里放入
+├── test.py
+├── image_encoder.py
+├── text_encoder.py
+├── clip.py
+└── demo_data/
+```
 
-- 六个原始 Python 模块：图像/文本预处理、图像/文本编码、CLIP 运算、检索与检查入口；另附给定 `helpers.py`，供复用完成的 P1 图像编码器。
-- `openclip.npz`：原有完整图像与文本参数及 BPE merges，两版相同。不要用 P1 的仅图像权重替代。
-- `requirements.txt`：NumPy、Pillow；其余依赖来自 Python 标准库。
-- 根目录 `data.csv`：原始 20,000 条记录，字节不变；用于保留完整数据来源。
-- `demo_data/data.csv`：按既有十条案例顺序抽取的完整源记录，包含原始文本、网址与图片 SHA-256。
-- `demo_data/images/`、`cases.json`、`reference.npz`：完整的十案例本地运行材料，参考来自已有教师 FP32 文件。
-- `SOURCE-MANIFEST.json`：每个文件的来源、SHA-256、复制/链接动作与有意改动。
+## 文件结构
 
-本便携发放包只附十条演示的图片与运行材料；`test.py` 的外部 `--full-gallery` 模式已移除。根 CSV 保留 20,000 条原始记录，并不表示随包附带全部图片或全量候选特征。训练工程及大数据训练材料未附带；这里保留原推理与目标函数练习。
+| 文件 | 说明 |
+| --- | --- |
+| `image_encoder.py` | 图像塔：TODO-01～06（切 patch、多头注意力、Transformer 块、CLS 池化、投影归一化） |
+| `text_encoder.py` | 文本塔：TODO-07（因果注意力、EOT 池化） |
+| `clip.py` | TODO-08～09：余弦相似度与对称对比损失 |
+| `helpers.py`、`preprocess_image.py`、`preprocess_text.py` | 课程已提供，勿修改 |
+| `openclip.npz` | 完整模型权重（需自行下载，见上） |
+| `demo_data/` | 10 个演示案例的图片、文本与教师 FP32 参考 |
+| `CHECKS.json`、`SOURCE-MANIFEST.json` | 课程检查规则与源文件清单 |
+| `test.py` | 检查与检索入口 |
 
-运行、检查均使用本地文件，无需联网。十个精选案例用于代码核对，不代表完整数据集准确率。请保留整个目录结构，并将 `openclip.npz` 与六个原始模块及 `helpers.py` 置于同一目录；`demo_data/` 不可拆走。数据恢复说明见 [demo_data/README.md](demo_data/README.md)。
+## 运行方式
 
-## 完成与提交
+在项目根目录执行（Windows PowerShell / macOS / Linux 均可）：
 
-依据每个空位旁的 Step 说明实现计算，并运行独立参考与十案例检查。记录运行方法、检查结果、主要维度变化及调试过程；保留原九组练习。评分、报告、展示及截止时间以课程已发布要求为准。
+```bash
+# 完整检查：与教师参考对比、计算 CLIP 损失、跑 10 个检索案例
+python -B test.py --check
+```
 
-学生包不包含完整实现或逐步答案。
+全部正确时输出：
+
+```
+PASS: image/text embeddings agree with teacher FP32 reference
+PASS: symmetric CLIP loss = 1.2921942248535493e-05
+T2I-01 PASS ... T2I-05 PASS
+I2T-01 PASS ... I2T-05 PASS
+Passed 10/10 curated examples; 10 candidates; this is not dataset accuracy.
+```
+
+> 注：最后一行说明 10 个案例来自精选演示集，仅用于核对代码正确性，不代表在完整数据集上的检索准确率。
+
+其他用法：
+
+```bash
+# 以文搜图
+python -B test.py --text "a dog"
+
+# 以图搜文（把 <图片> 换成实际路径）
+python -B test.py --image ./demo_data/images/<某张图>.jpg
+
+# 交互模式
+python -B test.py --interactive
+```
+
+## 实现要点
+
+- 纯 NumPy 手写：矩阵乘法、LayerNorm、GELU、多头注意力、softmax 均由 `reshape` / `transpose` / `@` 实现。
+- 图像塔 12 层 / 宽 768 / 12 头，非因果注意力，取 CLS 池化；文本塔 12 层 / 宽 512 / 8 头，因果注意力，取首个 EOT（49407）位置池化。
+- 权重方向：`patch_weight` / `qkv_weight` / `fc1` / `fc2` 为 `[out,in]` 需要转置；`visual.proj` 与 `text_projection` 为 `[in,out]`，不能转置。
+- 相似度与损失：两塔输出先 L2 归一化，点积即余弦相似度；对比损失取两个检索方向的 log-sum-exp 交叉熵均值。
+
+## 依赖与参考
+
+- OpenCLIP ViT-B/32 预训练权重
+- 深圳大学 Python 程序设计课程 Project 4
