@@ -1,0 +1,71 @@
+{
+  "variant": "student",
+  "execution_mode": "python3 -B; OPENBLAS_NUM_THREADS=4; OMP_NUM_THREADS=4; no network",
+  "observed_environment": {
+    "python": "3.9.9",
+    "numpy": "1.26.4",
+    "Pillow": "9.3.0"
+  },
+  "declared_requirements": [
+    "numpy>=1.24",
+    "Pillow>=10"
+  ],
+  "note": "The preinstalled Pillow used for these offline checks was 9.3.0; the preserved course requirements recommend Pillow 10 or later. No dependency installation or network access was performed.",
+  "checks": {
+    "all_five_model_preprocess_files_byte_identical_to_variant_source": true,
+    "python_ast_syntax": true,
+    "source_manifest_hash_and_coverage": true,
+    "original_full_csv_rows": 20000,
+    "demo_csv_rows": 10,
+    "demo_records_equal_original_field_values_and_case_order": true,
+    "ten_image_sha256_match_source_csv": true,
+    "reference_byte_identical_to_independent_teacher_file": true,
+    "case_metadata_byte_identical_to_original": true,
+    "demo_rebuild_exit_code": 0,
+    "readme_and_code_fence_review_no_student_solution_snippets": true,
+    "no_cache_or_DS_Store_artifacts": true,
+    "no_machine_specific_paths_in_code_or_readmes": true,
+    "intentional_python_code_changes": [
+      "test.py: remove external full-gallery flag and branch only",
+      "demo_data/rebuild.py: local reference/case recovery; explicit optional download"
+    ],
+    "todo_groups": 9,
+    "unfinished_step_count": 45,
+    "unfinished_step_counts_by_group": {
+      "TODO-01": 3,
+      "TODO-02": 2,
+      "TODO-03": 11,
+      "TODO-04": 8,
+      "TODO-05": 3,
+      "TODO-06": 7,
+      "TODO-07": 4,
+      "TODO-08": 1,
+      "TODO-09": 6
+    },
+    "test_py_check_exit_code": 2,
+    "test_py_check_result": "Expected incomplete starter: TODO-01 Step 1",
+    "bundled_p1_helpers_byte_identical_to_given_public_helpers": true,
+    "completed_p1_reuse_with_p4_answer_text_and_clip": {
+      "result": "PASS",
+      "tokens_and_image_text_FP32_reference": "PASS",
+      "retrieval_cases": "10/10",
+      "p1_implementation_sha256": "9f376113e8378c1a52ede3d2b63bb769bf77f258d5c40e9ad24ce424a782bc0e",
+      "method": "Process-local module substitution only; no changes to either packaged P4 image_encoder.py."
+    }
+  },
+  "packaging": {
+    "dereference_symlinks": [
+      "openclip.npz"
+    ],
+    "retain_relative_paths": [
+      "openclip.npz",
+      "data.csv",
+      "demo_data/data.csv",
+      "demo_data/images/",
+      "demo_data/cases.json",
+      "demo_data/reference.npz",
+      "demo_data/restore_sources/"
+    ],
+    "model_sha256": "462e438871d75a33e1d98ad7c02101d1e6b31476214167fc79747f4030a964bd"
+  }
+}

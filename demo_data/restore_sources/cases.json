@@ -1,0 +1,179 @@
+{
+  "description": "Ten curated fine-tuned OpenCLIP pairs; default gallery has ten candidates",
+  "gallery": [
+    {
+      "article_id": "n24_01dd13ff-83c5-58ce-a321-018c6ae986e5",
+      "image": "images/n24_01dd13ff-83c5-58ce-a321-018c6ae986e5.jpg",
+      "caption": "Naomi Watts at home with “Swing,” a 2011 work in graphite and ink on paper by Alison Simmons, left, and “Tumbling Boy” by Scott Avett.",
+      "headline": "For Naomi Watts, Art Is Like a Tattoo. She Explains How.",
+      "text": "Naomi Watts at home with “Swing,” a 2011 work in graphite and ink on paper by Alison Simmons, left, and “Tumbling Boy” by Scott Avett. For Naomi Watts, Art Is Like a Tattoo. She Explains How.",
+      "url": "https://www.nytimes.com/2018/10/04/arts/design/naomi-watts-show-us-your-wall.html",
+      "image_url": "https://static01.nyt.com/images/2018/10/05/arts/05showwall1/05showwall1-facebookJumbo.jpg?year=2018&h=550&w=1050&s=b999dbd233a07f2043f3595b60e10090e0f6062b3beb147140e8bce449d2eceb&k=ZQJBKqZ0VN",
+      "topic": "arts_culture",
+      "full_gallery_index": 4
+    },
+    {
+      "article_id": "n24_0001e992-dc11-5150-88f8-950f63d314c1",
+      "image": "images/n24_0001e992-dc11-5150-88f8-950f63d314c1.jpg",
+      "caption": "At Island Pops, soursop and rum raisin ice creams are served beneath a sorbet of sorrel, the flowers steeped with cinnamon and cloves — a memory of a Caribbean Christmas.",
+      "headline": "Celebrating America, Scoop by Frosty Scoop",
+      "text": "At Island Pops, soursop and rum raisin ice creams are served beneath a sorbet of sorrel, the flowers steeped with cinnamon and cloves — a memory of a Caribbean Christmas. Celebrating America, Scoop by Frosty Scoop",
+      "url": "https://www.nytimes.com/2019/07/02/dining/ice-cream-shops.html",
+      "image_url": "https://static01.nyt.com/images/2019/07/03/dining/02icecream11/02icecream11-facebookJumbo-v2.jpg?year=2019&h=550&w=1050&s=55379d359228f4fcb4043b0be46f70f35f461d489c10194311edbd2eff9f7106&k=ZQJBKqZ0VN",
+      "topic": "food",
+      "full_gallery_index": 3000
+    },
+    {
+      "article_id": "n24_00bce0e8-553b-5136-ac37-6ee9b80a5d11",
+      "image": "images/n24_00bce0e8-553b-5136-ac37-6ee9b80a5d11.jpg",
+      "caption": "Mary Todd Lincoln, around 1863.",
+      "headline": "Was Mary Todd Lincoln Driven 'Mad' by a Vitamin Deficiency?",
+      "text": "Mary Todd Lincoln, around 1863. Was Mary Todd Lincoln Driven 'Mad' by a Vitamin Deficiency?",
+      "url": "https://www.nytimes.com/2016/07/09/health/mary-todd-lincoln-anemia-vitamin-b12.html",
+      "image_url": "https://static01.nyt.com/images/2016/07/08/science/12MARYTODD/12MARYTODD-facebookJumbo.jpg?year=2016&h=549&w=1050&s=f7ecd5c2ac99a0cbae8d6328fe3a0661cb2ded96e67f05b4322d52723b4ae671&k=ZQJBKqZ0VN",
+      "topic": "health_science",
+      "full_gallery_index": 5005
+    },
+    {
+      "article_id": "n24_004e0475-5158-5a31-b045-b22dd52f5fbd",
+      "image": "images/n24_004e0475-5158-5a31-b045-b22dd52f5fbd.jpg",
+      "caption": "Hatch, a modern maternity shop on Bleecker Street.",
+      "headline": "Millennial Moms-to-Be Don't Hide the Bump",
+      "text": "Hatch, a modern maternity shop on Bleecker Street. Millennial Moms-to-Be Don't Hide the Bump",
+      "url": "https://www.nytimes.com/2018/01/31/fashion/maternity-fashion-millennial-pregnancy-hatch.html",
+      "image_url": "https://static01.nyt.com/images/2018/02/01/fashion/25critic1/25critic1-facebookJumbo.jpg?year=2018&h=550&w=1050&s=a8d86217ebe658b7d6d99ef2869e478030f53205ed619207c230206687b44f9b&k=ZQJBKqZ0VN",
+      "topic": "homes_lifestyle",
+      "full_gallery_index": 8000
+    },
+    {
+      "article_id": "n24_0765c4df-9090-5263-89d6-609b7c035f9d",
+      "image": "images/n24_0765c4df-9090-5263-89d6-609b7c035f9d.jpg",
+      "caption": "Migratory dunlins flying over a field flooded as part of the Nature Conservancy’s BirdReturns program.",
+      "headline": "Using the Airbnb Model to Protect the Environment",
+      "text": "Migratory dunlins flying over a field flooded as part of the Nature Conservancy’s BirdReturns program. Using the Airbnb Model to Protect the Environment",
+      "url": "https://www.nytimes.com/2017/12/29/business/economy/airbnb-protect-environment.html",
+      "image_url": "https://static01.nyt.com/images/2017/12/31/business/31VIEW1/merlin_131241515_fac54f67-d9a6-4e32-90fd-2081131d3671-facebookJumbo.jpg?year=2017&h=549&w=1050&s=c3d14155d4e1cbe9c7d199e93ed7da5274cdb54131c406864ac15139ab924287&k=ZQJBKqZ0VN",
+      "topic": "society_economy",
+      "full_gallery_index": 10028
+    },
+    {
+      "article_id": "n24_0008f3ae-3f53-53e7-8439-163c0024c186",
+      "image": "images/n24_0008f3ae-3f53-53e7-8439-163c0024c186.jpg",
+      "caption": "Alex Mather, left, and Adam Hansmann, co-founders of the subscription-based sports news website, The Athletic, pose for a portrait in their headquarters in San Francisco in 2017.",
+      "headline": "The Athletic Lays Off 8 Percent of Staff",
+      "text": "Alex Mather, left, and Adam Hansmann, co-founders of the subscription-based sports news website, The Athletic, pose for a portrait in their headquarters in San Francisco in 2017. The Athletic Lays Off 8 Percent of Staff",
+      "url": "https://www.nytimes.com/2020/06/05/sports/the-athletic-layoffs.html",
+      "image_url": "https://static01.nyt.com/images/2020/06/05/sports/05athletic-layoffs-1/05athletic-layoffs-1-facebookJumbo.jpg?year=2020&h=549&w=1050&s=7c4d2a1c454b7309d2d0f54316d93d9bb356bbfdc09df900ff31fc42c82be19f&k=ZQJBKqZ0VN",
+      "topic": "sports",
+      "full_gallery_index": 13002
+    },
+    {
+      "article_id": "n24_013f8125-c120-525a-89c1-e12d6ae07bc6",
+      "image": "images/n24_013f8125-c120-525a-89c1-e12d6ae07bc6.jpg",
+      "caption": "According to RM Auctions' presale estimate, this 1948 Tucker 48 could sell for as much as $1.6 million.",
+      "headline": "Weekend Auto Calendar: Pebble, Pebble Everywhere",
+      "text": "According to RM Auctions' presale estimate, this 1948 Tucker 48 could sell for as much as $1.6 million. Weekend Auto Calendar: Pebble, Pebble Everywhere",
+      "url": "https://www.nytimes.com/2014/08/16/automobiles/weekend-auto-calendar-pebble-pebble-everywhere.html",
+      "image_url": "https://static01.nyt.com/images/2014/08/16/automobiles/16WEEKEND-image/16WEEKEND-image-articleLarge.png?year=2014&h=438&w=600&s=4feee93ea74ff6a67ee72efe461f62d849aeccef36dc1c925d03030068037a8c&k=ZQJBKqZ0VN&tw=1",
+      "topic": "technology_transport",
+      "full_gallery_index": 15008
+    },
+    {
+      "article_id": "n24_017ea726-ccc3-5ace-840d-11dac408bbea",
+      "image": "images/n24_017ea726-ccc3-5ace-840d-11dac408bbea.jpg",
+      "caption": "A panda relaxing at the Chengdu Research Base of Giant Panda Breeding.",
+      "headline": "In Chengdu, Finding Peace in Parks and Heat in Cuisine",
+      "text": "A panda relaxing at the Chengdu Research Base of Giant Panda Breeding. In Chengdu, Finding Peace in Parks and Heat in Cuisine",
+      "url": "https://www.nytimes.com/2018/02/16/travel/chengdu-china-budget-affordable-food.html",
+      "image_url": "https://static01.nyt.com/images/2018/02/25/travel/25frugal-chengdu6/18frugal-chengdu6-facebookJumbo.jpg?year=2018&h=550&w=1050&s=b0793303296e0b8c0a197be4c4271de40cdb16a245f37d3e7acf875b44257313&k=ZQJBKqZ0VN",
+      "topic": "travel",
+      "full_gallery_index": 18011
+    },
+    {
+      "article_id": "n24_020d509f-5f3d-5715-8d16-acafa9d4a034",
+      "image": "images/n24_020d509f-5f3d-5715-8d16-acafa9d4a034.jpg",
+      "caption": "\"Archers Shooting at a Herm\" is one of the 150 drawings by Michelangelo that will be on display this fall at the Metropolitan Museum of Art.",
+      "headline": "Met Museum Plans Michelangelo Exhibition",
+      "text": "\"Archers Shooting at a Herm\" is one of the 150 drawings by Michelangelo that will be on display this fall at the Metropolitan Museum of Art. Met Museum Plans Michelangelo Exhibition",
+      "url": "https://www.nytimes.com/2017/05/08/arts/design/met-museum-michelangelo-exhibition.html",
+      "image_url": "https://static01.nyt.com/images/2017/05/06/arts/08michelangelo/08michelangelo-facebookJumbo.jpg?year=2017&h=550&w=1050&s=746848a951ccc2ec2d728cd9c74502e4b5416c771e39cfb8602dfde172414cee&k=ZQJBKqZ0VN",
+      "topic": "arts_culture",
+      "full_gallery_index": 5
+    },
+    {
+      "article_id": "n24_03abf0c4-9202-55fc-abf2-2e2f3427b322",
+      "image": "images/n24_03abf0c4-9202-55fc-abf2-2e2f3427b322.jpg",
+      "caption": "A still from a video shows Lydia Vagts, a painting conservator at the Museum of Fine Arts, Boston, with “Houses at Auvers” by van Gogh.",
+      "headline": "Preserving the Past for Museum Visitors of the Future",
+      "text": "A still from a video shows Lydia Vagts, a painting conservator at the Museum of Fine Arts, Boston, with “Houses at Auvers” by van Gogh. Preserving the Past for Museum Visitors of the Future",
+      "url": "https://www.nytimes.com/2019/10/23/arts/design/museum-conservators-public.html",
+      "image_url": "https://static01.nyt.com/images/2019/10/27/multimedia/27sp-conserve-mfa/27sp-conserve-mfa-facebookJumbo.jpg?year=2019&h=550&w=1050&s=8dd491a14590709c2eef3fdcd7e0448386855dc71905b3ed9bce4f312a34f385&k=ZQJBKqZ0VN",
+      "topic": "arts_culture",
+      "full_gallery_index": 10
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "T2I-01",
+      "direction": "text_to_image",
+      "query_index": 0,
+      "expected_article_id": "n24_01dd13ff-83c5-58ce-a321-018c6ae986e5"
+    },
+    {
+      "case_id": "T2I-02",
+      "direction": "text_to_image",
+      "query_index": 1,
+      "expected_article_id": "n24_0001e992-dc11-5150-88f8-950f63d314c1"
+    },
+    {
+      "case_id": "T2I-03",
+      "direction": "text_to_image",
+      "query_index": 2,
+      "expected_article_id": "n24_00bce0e8-553b-5136-ac37-6ee9b80a5d11"
+    },
+    {
+      "case_id": "T2I-04",
+      "direction": "text_to_image",
+      "query_index": 3,
+      "expected_article_id": "n24_004e0475-5158-5a31-b045-b22dd52f5fbd"
+    },
+    {
+      "case_id": "T2I-05",
+      "direction": "text_to_image",
+      "query_index": 4,
+      "expected_article_id": "n24_0765c4df-9090-5263-89d6-609b7c035f9d"
+    },
+    {
+      "case_id": "I2T-01",
+      "direction": "image_to_text",
+      "query_index": 5,
+      "expected_article_id": "n24_0008f3ae-3f53-53e7-8439-163c0024c186"
+    },
+    {
+      "case_id": "I2T-02",
+      "direction": "image_to_text",
+      "query_index": 6,
+      "expected_article_id": "n24_013f8125-c120-525a-89c1-e12d6ae07bc6"
+    },
+    {
+      "case_id": "I2T-03",
+      "direction": "image_to_text",
+      "query_index": 7,
+      "expected_article_id": "n24_017ea726-ccc3-5ace-840d-11dac408bbea"
+    },
+    {
+      "case_id": "I2T-04",
+      "direction": "image_to_text",
+      "query_index": 8,
+      "expected_article_id": "n24_020d509f-5f3d-5715-8d16-acafa9d4a034"
+    },
+    {
+      "case_id": "I2T-05",
+      "direction": "image_to_text",
+      "query_index": 9,
+      "expected_article_id": "n24_03abf0c4-9202-55fc-abf2-2e2f3427b322"
+    }
+  ],
+  "candidates": 10,
+  "selection": "Fine-tuned full-pool Top-1 examples; default test recomputes all ten pairs with NumPy"
+}

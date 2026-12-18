@@ -1,0 +1,439 @@
+{
+  "format_version": 1,
+  "package": "P4 student",
+  "source_root": "Paths in sources are relative to the course root 26.09_U_Python.",
+  "manifest_scope": "All package files except this manifest itself. Symlink checksums refer to dereferenced file bytes.",
+  "archive_requirement": "Dereference openclip.npz build-stage symlink into ordinary file bytes. Retain all relative paths under this package root.",
+  "source_record_count": 20000,
+  "demo_record_count": 10,
+  "student_step_blanks": 45,
+  "intentional_omissions": [
+    ".DS_Store, __pycache__, and .pyc artifacts",
+    "External full-gallery branch and its datasets/teacher feature dependencies",
+    "Large-dataset training project and answer-bearing course lab.md"
+  ],
+  "files": [
+    {
+      "path": "CHECKS.json",
+      "sha256": "85ea2ccbf006229bfbc1e37ead717290c4045e26e5be65cc4192f282db095ed0",
+      "size_bytes": 2619,
+      "action": "generated_check_record",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/test.py",
+          "sha256": "78d305a3e55592e6dca6feb658ab3d121e0a339076acee7d75ef021716837f99"
+        }
+      ],
+      "intentional_changes": "New record of offline execution, source/data integrity, portability and student-answer separation checks; no model implementation content."
+    },
+    {
+      "path": "README.md",
+      "sha256": "f1683ab685ca783e8bf2373843b8b4f7b56ed42e8e803f1bdd22684eecfb64a1",
+      "size_bytes": 5203,
+      "action": "derive",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/README.md",
+          "sha256": "c0da4edc531c10b46898d756f6f22a23e9a4ab9868a403fe97de4add91560377"
+        },
+        {
+          "path": "szu_python_openclip/openclip_student/image_encoder.py",
+          "sha256": "42e4d625fb74b9b57fe9f6d30eacf45010b0f9079b65a5e33cfd17b46fc8a861"
+        },
+        {
+          "path": "szu_python_openclip/openclip_student/text_encoder.py",
+          "sha256": "a02db3755800464a397e2ec11386667201a7fde119456f23f5f9524c19ebfdbd"
+        },
+        {
+          "path": "szu_python_openclip/openclip_student/clip.py",
+          "sha256": "43ee0063497fe73a765a6eff78de932eed2b96bf4c9fcf5e24665afb90f4fed5"
+        }
+      ],
+      "intentional_changes": "Replace machine-specific/external-folder release instructions with a portable ten-case guide. Preserve nine exercise groups and 45 student step blanks; add no scoring values or solution snippets. Explain supported reuse of a completed P1 image encoder with the bundled P1 helpers; keep the full P4 checkpoint and original P4 tasks."
+    },
+    {
+      "path": "clip.py",
+      "sha256": "43ee0063497fe73a765a6eff78de932eed2b96bf4c9fcf5e24665afb90f4fed5",
+      "size_bytes": 3752,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/clip.py",
+          "sha256": "43ee0063497fe73a765a6eff78de932eed2b96bf4c9fcf5e24665afb90f4fed5"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "data.csv",
+      "sha256": "1f02d4a487b2cd3d65e68e377b86b83e00efbfce171b1e71ffbe764e929290cb",
+      "size_bytes": 23904875,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/data.csv",
+          "sha256": "1f02d4a487b2cd3d65e68e377b86b83e00efbfce171b1e71ffbe764e929290cb"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/README.md",
+      "sha256": "2c7182f50375266686259ca131d1301ae904444deb1212cda0acfa039460ebaf",
+      "size_bytes": 1389,
+      "action": "derive",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/README.md",
+          "sha256": "4f959f2523d20eb20354a4a156524cca80ea2943d148276191d029d2d97792bb"
+        }
+      ],
+      "intentional_changes": "Document package-local recovery, ten exact records, and relative paths. Remove legacy Windows and external teacher paths."
+    },
+    {
+      "path": "demo_data/cases.json",
+      "sha256": "3be86b3d3c19dd907699313ebbd74c67706c7f52be74849f5c761896bf2be5af",
+      "size_bytes": 11361,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/cases.json",
+          "sha256": "3be86b3d3c19dd907699313ebbd74c67706c7f52be74849f5c761896bf2be5af"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/data.csv",
+      "sha256": "0dab74e116ad42a3d5b12187bac35218b5be00b7dc78b6586d38ab66d934fab7",
+      "size_bytes": 11932,
+      "action": "extract_rows",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/data.csv",
+          "sha256": "1f02d4a487b2cd3d65e68e377b86b83e00efbfce171b1e71ffbe764e929290cb"
+        },
+        {
+          "path": "szu_python_openclip/datasets/sources.csv",
+          "sha256": "1f02d4a487b2cd3d65e68e377b86b83e00efbfce171b1e71ffbe764e929290cb"
+        },
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/cases.json",
+          "sha256": "3be86b3d3c19dd907699313ebbd74c67706c7f52be74849f5c761896bf2be5af"
+        }
+      ],
+      "intentional_changes": "Exactly ten source records, all original CSV field values unchanged, ordered by the original cases gallery. CSV serialization uses UTF-8 BOM and LF; no records invented.",
+      "source_csv_record_numbers": [
+        5,
+        3001,
+        5006,
+        8001,
+        10029,
+        13003,
+        15009,
+        18012,
+        6,
+        11
+      ],
+      "article_ids": [
+        "n24_01dd13ff-83c5-58ce-a321-018c6ae986e5",
+        "n24_0001e992-dc11-5150-88f8-950f63d314c1",
+        "n24_00bce0e8-553b-5136-ac37-6ee9b80a5d11",
+        "n24_004e0475-5158-5a31-b045-b22dd52f5fbd",
+        "n24_0765c4df-9090-5263-89d6-609b7c035f9d",
+        "n24_0008f3ae-3f53-53e7-8439-163c0024c186",
+        "n24_013f8125-c120-525a-89c1-e12d6ae07bc6",
+        "n24_017ea726-ccc3-5ace-840d-11dac408bbea",
+        "n24_020d509f-5f3d-5715-8d16-acafa9d4a034",
+        "n24_03abf0c4-9202-55fc-abf2-2e2f3427b322"
+      ]
+    },
+    {
+      "path": "demo_data/images/n24_0001e992-dc11-5150-88f8-950f63d314c1.jpg",
+      "sha256": "6e9a326053b7907025a94a5874a7745e9aa6e90405ada71bc36e0a6b8a08627f",
+      "size_bytes": 39046,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/images/n24_0001e992-dc11-5150-88f8-950f63d314c1.jpg",
+          "sha256": "6e9a326053b7907025a94a5874a7745e9aa6e90405ada71bc36e0a6b8a08627f"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/images/n24_0008f3ae-3f53-53e7-8439-163c0024c186.jpg",
+      "sha256": "7ff106a0a3c31a45af710de995a826f2f69aab1d55369035bbf4fe952ab72e24",
+      "size_bytes": 35495,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/images/n24_0008f3ae-3f53-53e7-8439-163c0024c186.jpg",
+          "sha256": "7ff106a0a3c31a45af710de995a826f2f69aab1d55369035bbf4fe952ab72e24"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/images/n24_004e0475-5158-5a31-b045-b22dd52f5fbd.jpg",
+      "sha256": "20936cdd3deb7a673627f83898020841012aac46bf3a188a174f835d9ea7ead8",
+      "size_bytes": 42909,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/images/n24_004e0475-5158-5a31-b045-b22dd52f5fbd.jpg",
+          "sha256": "20936cdd3deb7a673627f83898020841012aac46bf3a188a174f835d9ea7ead8"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/images/n24_00bce0e8-553b-5136-ac37-6ee9b80a5d11.jpg",
+      "sha256": "ac91eaaf39383a07af3fc3086094c73714fcf68b4bef1183b47999567f1a5089",
+      "size_bytes": 32151,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/images/n24_00bce0e8-553b-5136-ac37-6ee9b80a5d11.jpg",
+          "sha256": "ac91eaaf39383a07af3fc3086094c73714fcf68b4bef1183b47999567f1a5089"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/images/n24_013f8125-c120-525a-89c1-e12d6ae07bc6.jpg",
+      "sha256": "874f58b8b0704ee63427b1daf46517229dde6190daeed9f1c8f7622a7ee7510b",
+      "size_bytes": 37901,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/images/n24_013f8125-c120-525a-89c1-e12d6ae07bc6.jpg",
+          "sha256": "874f58b8b0704ee63427b1daf46517229dde6190daeed9f1c8f7622a7ee7510b"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/images/n24_017ea726-ccc3-5ace-840d-11dac408bbea.jpg",
+      "sha256": "5308f2e27e34a48fe880f655f39a32d6a70242b1c5bf2c91b35c75ca05810400",
+      "size_bytes": 53847,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/images/n24_017ea726-ccc3-5ace-840d-11dac408bbea.jpg",
+          "sha256": "5308f2e27e34a48fe880f655f39a32d6a70242b1c5bf2c91b35c75ca05810400"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/images/n24_01dd13ff-83c5-58ce-a321-018c6ae986e5.jpg",
+      "sha256": "bedc80b5c33450fd652e3d07c800d7c4426255225129da480433cdf996b6740e",
+      "size_bytes": 26454,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/images/n24_01dd13ff-83c5-58ce-a321-018c6ae986e5.jpg",
+          "sha256": "bedc80b5c33450fd652e3d07c800d7c4426255225129da480433cdf996b6740e"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/images/n24_020d509f-5f3d-5715-8d16-acafa9d4a034.jpg",
+      "sha256": "b6a247787521abf9295dce1b7c091a55e250e24a49f438f9358458237466f121",
+      "size_bytes": 40100,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/images/n24_020d509f-5f3d-5715-8d16-acafa9d4a034.jpg",
+          "sha256": "b6a247787521abf9295dce1b7c091a55e250e24a49f438f9358458237466f121"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/images/n24_03abf0c4-9202-55fc-abf2-2e2f3427b322.jpg",
+      "sha256": "15c3c2210b61973f77a0e8095d30876193715500ce79a54b6bef9a5e8a1756f2",
+      "size_bytes": 53160,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/images/n24_03abf0c4-9202-55fc-abf2-2e2f3427b322.jpg",
+          "sha256": "15c3c2210b61973f77a0e8095d30876193715500ce79a54b6bef9a5e8a1756f2"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/images/n24_0765c4df-9090-5263-89d6-609b7c035f9d.jpg",
+      "sha256": "dd1c00f16ea3d9ad6e2b9330a9b3442de84108b23d41a95126b416477c512e60",
+      "size_bytes": 39068,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/images/n24_0765c4df-9090-5263-89d6-609b7c035f9d.jpg",
+          "sha256": "dd1c00f16ea3d9ad6e2b9330a9b3442de84108b23d41a95126b416477c512e60"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/rebuild.py",
+      "sha256": "e7f04cd3384fe21bc77d50e0c5b482b477a9a13175556c09c57603f8ed564e98",
+      "size_bytes": 3175,
+      "action": "derive",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/rebuild.py",
+          "sha256": "53b559bf7d657510f162a6c7b23e465f0804020011bbafe220c84b8b7d8a0dbe"
+        }
+      ],
+      "intentional_changes": "Make recovery self-contained: local restore_sources for original cases/teacher reference; explicit opt-in download only; preserve CSV/image checks and support relative --source-root."
+    },
+    {
+      "path": "demo_data/reference.npz",
+      "sha256": "96fe4daada4de3a24260721dc905be6ce62786c47c01af715251f80cd85d99f0",
+      "size_bytes": 47912,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_teacher/runs/current/demo_reference.npz",
+          "sha256": "96fe4daada4de3a24260721dc905be6ce62786c47c01af715251f80cd85d99f0"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/restore_sources/cases.json",
+      "sha256": "3be86b3d3c19dd907699313ebbd74c67706c7f52be74849f5c761896bf2be5af",
+      "size_bytes": 11361,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/demo_data/cases.json",
+          "sha256": "3be86b3d3c19dd907699313ebbd74c67706c7f52be74849f5c761896bf2be5af"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "demo_data/restore_sources/reference.npz",
+      "sha256": "96fe4daada4de3a24260721dc905be6ce62786c47c01af715251f80cd85d99f0",
+      "size_bytes": 47912,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_teacher/runs/current/demo_reference.npz",
+          "sha256": "96fe4daada4de3a24260721dc905be6ce62786c47c01af715251f80cd85d99f0"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "helpers.py",
+      "sha256": "237f547291b6b99c673ede697a5430f92c450d70dec3d43eab5959977a313e38",
+      "size_bytes": 2417,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "week8-15（进阶项目）/2026-Advanced-Projects/project1-numpy/helpers.py",
+          "sha256": "237f547291b6b99c673ede697a5430f92c450d70dec3d43eab5959977a313e38"
+        }
+      ],
+      "intentional_changes": "None; exact supplied P1 helpers, included only to support replacement with a completed P1 image_encoder.py. Canonical P4 model files remain unchanged."
+    },
+    {
+      "path": "image_encoder.py",
+      "sha256": "42e4d625fb74b9b57fe9f6d30eacf45010b0f9079b65a5e33cfd17b46fc8a861",
+      "size_bytes": 10254,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/image_encoder.py",
+          "sha256": "42e4d625fb74b9b57fe9f6d30eacf45010b0f9079b65a5e33cfd17b46fc8a861"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "openclip.npz",
+      "sha256": "462e438871d75a33e1d98ad7c02101d1e6b31476214167fc79747f4030a964bd",
+      "size_bytes": 613030292,
+      "action": "symlink",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/openclip.npz",
+          "sha256": "462e438871d75a33e1d98ad7c02101d1e6b31476214167fc79747f4030a964bd"
+        }
+      ],
+      "intentional_changes": "Build-stage storage link to the identical full image/text checkpoint. Archive as ordinary file bytes by dereferencing; runtime expects ./openclip.npz.",
+      "symlink_target": "../../../../../../szu_python_openclip/openclip_student/openclip.npz"
+    },
+    {
+      "path": "preprocess_image.py",
+      "sha256": "b22be1e08e1eefba7a60be1c61ecf343fb8291da2188a455159833bb7a50ae36",
+      "size_bytes": 1790,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/preprocess_image.py",
+          "sha256": "b22be1e08e1eefba7a60be1c61ecf343fb8291da2188a455159833bb7a50ae36"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "preprocess_text.py",
+      "sha256": "79245a04b6b04c1944a02d7bd7dffd748090024cb72fccf7329772f2394bd619",
+      "size_bytes": 6090,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/preprocess_text.py",
+          "sha256": "79245a04b6b04c1944a02d7bd7dffd748090024cb72fccf7329772f2394bd619"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "67a9c15a6fa737b3ea8f2920b6f8cf51cdbbbdaee9ee4545db64e21fa15ae7ac",
+      "size_bytes": 23,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/requirements.txt",
+          "sha256": "67a9c15a6fa737b3ea8f2920b6f8cf51cdbbbdaee9ee4545db64e21fa15ae7ac"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    },
+    {
+      "path": "test.py",
+      "sha256": "5e8acebce9764f216003348ae48b0f1bb89c643869fc4c0960c514846a5d1018",
+      "size_bytes": 6061,
+      "action": "derive",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/test.py",
+          "sha256": "78d305a3e55592e6dca6feb658ab3d121e0a339076acee7d75ef021716837f99"
+        }
+      ],
+      "intentional_changes": "Remove only the optional external 20,000-item gallery branch and flag. Preserve the ten-case checks, query interfaces, ranking and numeric tolerances; all model code remains unchanged."
+    },
+    {
+      "path": "text_encoder.py",
+      "sha256": "a02db3755800464a397e2ec11386667201a7fde119456f23f5f9524c19ebfdbd",
+      "size_bytes": 2544,
+      "action": "copy",
+      "sources": [
+        {
+          "path": "szu_python_openclip/openclip_student/text_encoder.py",
+          "sha256": "a02db3755800464a397e2ec11386667201a7fde119456f23f5f9524c19ebfdbd"
+        }
+      ],
+      "intentional_changes": "None; copied bytes are unchanged."
+    }
+  ]
+}
