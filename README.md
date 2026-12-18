@@ -17,7 +17,7 @@ pip install -r requirements.txt
 
 请先从网盘下载，并放到项目根目录：
 
-> 下载链接：`<在这里粘贴你的网盘链接>`
+> 下载链接：https://pan.baidu.com/s/1bkd18jKFQNPCAy1AdY0cbg （提取码：`nqf3`）
 
 下载后目录结构应包含：
 
