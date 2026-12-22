@@ -9,6 +9,7 @@
 
 ```bash
 pip install -r requirements.txt
+pip install flask
 ```
 
 ## 模型权重（重要）
